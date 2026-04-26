@@ -1,0 +1,57 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(bluebiscuit-background.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+h1 {
+    color: white;
+    font-size: 3rem;
+    padding-top: 50px;
+}
+
+main {
+    height: 200px;
+    width: 400px;
+    background-color: rgba(0, 0, 0, 0.548);
+    border: rgb(91, 160, 218) solid 3px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    margin: 50px auto;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+main label {
+    color: white;
+}
+
+main input {
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+
+input[type="text"] {
+    text-align: center;
+}
+
+input[type="submit"]:hover {
+    cursor: pointer;
+    background-color: rgb(36, 177, 243);
+    color: white;
+    padding: 5px 10px;
+    transition: 0.3s ease;
+}

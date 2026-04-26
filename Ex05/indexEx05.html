@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indíce de Massa Corporal</title>
+    <link rel="stylesheet" href="styleEx05.css">
+</head>
+<body>
+    <form action="#" method="post">
+        <h1>Indíce de Massa Corporal</h1>
+        <fieldset>
+            <legend>Dados do Usuário</legend>
+            <label for="nome-usuario">Nome:</label>
+            <input type="text" id="nome-usuario" name="nome-usuario" placeholder="Insira seu Nome" required>
+        </fieldset>
+        <fieldset>
+            <legend>Dados da Medida</legend>
+            <div>
+                <label for="altura-usuario">Altura (cm): </label>
+                <input type="number" id="altura-usuario" name="altura-usuario" placeholder="Insira sua Altura em Centímetros" required>
+            </div>
+            <div>
+                <label for="peso-usuario">Peso (kg): </label>
+                <input type="number" id="peso-usuario" name="peso-usuario" placeholder="Insira seu Peso em Quilogramas" required>
+            </div>
+        </fieldset>
+        <input type="submit" value="Calcular IMC" onclick="calcularIMC()">
+    </form>
+    <script src="scriptEx05.js"></script>
+</body>
+</html>
